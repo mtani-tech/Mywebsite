@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073763">
+  <meta name="description" content="Browse MTANI TECH goods and accessories currently listed in the product database.">
+  <title>Goods & Accessories | MTANI TECH</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="goods.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>MTANI TECH</span></a>
+    <nav><a href="index.html">Home</a><a href="accessories.html">Accessories</a><a href="admin.html">Manage goods</a></nav>
+  </header>
+  <main class="admin-page">
+    <p class="eyebrow">LIVE DATABASE CATALOG</p>
+    <h1>Goods & accessories</h1>
+    <p>Browse active products currently saved in the MTANI TECH database. Availability and prices should be confirmed with the seller.</p>
+    <p id="goodsStatus" class="notice" role="status">Loading goods…</p>
+    <section id="goodsCatalog" hidden>
+      <div class="form-actions">
+        <label for="goodsSearch">Search goods</label><input id="goodsSearch" type="search" placeholder="Name, category or description">
+        <label for="goodsCategory">Category</label><select id="goodsCategory"><option value="">All categories</option></select>
+      </div>
+      <p id="goodsCount" class="small-note"></p>
+      <div id="goodsList" class="product-grid"></div>
+    </section>
+    <p class="small-note">Only active product listings are shown here. To add or edit goods, use the protected admin dashboard after connecting the Supabase project.</p>
+  </main>
+  <footer><p>MTANI TECH · Product discovery and seller enquiries for Tanzania.</p></footer>
+</body>
+</html>
