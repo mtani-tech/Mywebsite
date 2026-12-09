@@ -1,0 +1,9 @@
+-- Optional starter inventory is intentionally not seeded automatically.
+-- Add verified goods through admin.html after configuring Supabase and assigning
+-- your trusted account the admin role. Example catalog ideas in catalog.js are
+-- not verified seller stock and must not be presented as confirmed listings.
+--
+-- For each real listing, provide:
+--   name, category, description, price (TZS), image_url, vendor_name,
+--   stock_quantity, product_type, download_url (free digital resources only),
+--   and active=true only after the listing has been verified.
